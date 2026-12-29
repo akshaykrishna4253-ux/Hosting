@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<body>
+    <h1>Welcome to service page</h1>
+    <li><a href="{% url 'about' %}">About</a></li>
+    <li><a href= "{% url 'contact' %}">Contact</a></li>
+    <li><a href= "{% url 'home' %}">Home</a></li>
+    <li><a class="ab" href= "{% url 'product' %}">Product</a></li><br>
+
+</body>
+</html>
+{% endblock %}

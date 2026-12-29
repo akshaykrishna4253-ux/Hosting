@@ -1,0 +1,9 @@
+<h1>Dashboard</h1>
+
+{{ request.session.name }}
+{{ request.session.email }}
+{{ request.session.user_id }}
+
+<a href="{% url 'profile' %}">Profile</a>
+
+<p>Welcome to your dashboard. {{ request.COOKIES.user_name }}</p>

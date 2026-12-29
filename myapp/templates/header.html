@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+button {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+</style>
+<body>
+
+
+<header>
+    <h2>AK TECH</h2>
+
+    <nav>
+        <a href="{% url 'home' %}">Index</a>
+        <a href="{% url 'about' %}">About</a>
+        <a href="{% url 'service' %}">Services</a>
+        <a href="{% url 'contact' %}">Contact</a>
+    </nav>
+
+    <a href="{% url 'login' %}">Login</a>
+</header>
+
+</body>
+</html>
